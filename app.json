@@ -3,7 +3,7 @@
     "name": "Koala",
     "slug": "Koala",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/icon.png",
     "scheme": "koala",
     "userInterfaceStyle": "automatic",
@@ -15,7 +15,8 @@
         "icon": "./assets/icon.png",
         "predictiveBackGestureEnabled": false,
         "package": "com.anonymous.Koala"
-      }
+      },
+      "package": "com.danel7.Koala"
     },
     "web": {
       "output": "static",
@@ -26,11 +27,10 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "android": {
-            "image": "./assets/images/splash-icon.png",
-            "imageWidth": 76
-          }
+          "backgroundColor": "#F6FBFA",
+          "image": "./assets/icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
         }
       ]
     ],
